@@ -1,0 +1,6 @@
+{
+  "name": "Village Widget",
+  "description": "Interactive 3D low-poly village diorama with live weather, sunrise-sunset transitions, and a Google-coloured depth clock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

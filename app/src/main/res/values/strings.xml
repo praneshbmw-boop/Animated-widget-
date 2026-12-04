@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Village Widget</string>
+    <string name="loading_weather">Loading weather…</string>
+    <string name="detecting_location">Detecting location</string>
+    <string name="hint_village_interact">Drag to orbit · Tap villagers &amp; animals</string>
+    <string name="pin_widget_button">Pin Widget</string>
+    <string name="widget_description">3D Village Clock &amp; Live Weather Widget</string>
+    <string name="mode_auto">Auto</string>
+    <string name="mode_sunny">Sunny</string>
+    <string name="mode_rain">Rain</string>
+    <string name="mode_snow">Snow</string>
+    <string name="mode_night">Night</string>
+    <string name="cd_weather_icon">Current weather condition</string>
+    <string name="cd_refresh_weather">Refresh weather and location</string>
+    <string name="cd_toggle_unit">Toggle Celsius or Fahrenheit</string>
+    <string name="cd_cycle_sky_mode">Cycle sky and weather mode</string>
+    <string name="cd_pin_widget">Add widget to home screen</string>
+    <string name="pin_dialog_title">Add Village Widget</string>
+    <string name="pin_dialog_message">Long-press an empty space on your Android Home Screen, select Widgets, and drag Village Widget onto your home screen.</string>
+    <string name="pin_dialog_confirm">Got it</string>
+    <string name="pin_requested_toast">Follow your launcher prompt to place Village Widget on your Home Screen.</string>
+</resources>
